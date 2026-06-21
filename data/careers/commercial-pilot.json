@@ -1,0 +1,54 @@
+{
+  "id": "commercial-pilot",
+  "layer": "career",
+  "name": "Commercial pilot (DGCA CPL)",
+  "description": "Pilot licensed by DGCA to fly commercially in India. Same fundamentals as airline pilots globally, with country-specific conversion paths to FAA, EASA, GCAA licenses.",
+  "country": [
+    "IN",
+    "global"
+  ],
+  "tags": [
+    "aviation",
+    "high-stakes",
+    "capital-intensive"
+  ],
+  "career_details": {
+    "day_in_life": "Pre-flight briefing covers weather, route, fuel, passengers and known hazards. Walk-around inspection of the aircraft. Cockpit prep, checklist discipline at every phase. Most of the flight is monitoring automation and managing unexpected variables: thunderstorms, traffic, sick passengers, minor system anomalies. Crew rest rules govern your week. The job is hours of routine punctuated by minutes that matter intensely.",
+    "salary_ranges": [
+      {
+        "country": "IN",
+        "level": "entry",
+        "currency": "INR",
+        "min": 1500000,
+        "max": 3000000,
+        "as_of": "2026-06-21"
+      },
+      {
+        "country": "IN",
+        "level": "senior",
+        "currency": "INR",
+        "min": 8000000,
+        "max": 25000000,
+        "as_of": "2026-06-21"
+      }
+    ],
+    "demand_trend": "growing",
+    "mental_health_notes": "Disrupted circadian rhythms, time away from family, and high vigilance demands take a measurable toll. Career-ending medical disqualifications are a constant possibility; income protection insurance matters here.",
+    "failure_fallbacks": [
+      "air-traffic-controller",
+      "aviation-engineer"
+    ]
+  },
+  "verified_mentor": {
+    "name": "Pending verification",
+    "bio": "Seat reserved for an active CPL holder with \u22651000 hours. Reach out via GitHub to claim.",
+    "last_reviewed": "2026-06-21"
+  },
+  "sources": [
+    {
+      "title": "DGCA India",
+      "url": "https://www.dgca.gov.in",
+      "fetched_on": "2026-06-21"
+    }
+  ]
+}

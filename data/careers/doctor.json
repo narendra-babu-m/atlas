@@ -1,0 +1,67 @@
+{
+  "id": "doctor",
+  "layer": "career",
+  "name": "Doctor (MBBS + practice)",
+  "description": "Licensed medical practitioner. Path begins with NEET UG, runs through MBBS, internship, and typically a PG specialisation.",
+  "country": [
+    "IN",
+    "global"
+  ],
+  "tags": [
+    "healthcare",
+    "high-stakes",
+    "long-prep"
+  ],
+  "career_details": {
+    "day_in_life": "OPD rounds in the morning. Patients arrive faster than charts can be written. Decisions on imaging, medication, referral. By afternoon, ward rounds for inpatients. Emergency call duty rotates; nights vary from quiet observation to multi-trauma resuscitation. Documentation lives between every patient. The work is unglamorous more often than dramatic, and the cost of inattention is high.",
+    "salary_ranges": [
+      {
+        "country": "IN",
+        "level": "entry",
+        "currency": "INR",
+        "min": 600000,
+        "max": 1200000,
+        "as_of": "2026-06-21"
+      },
+      {
+        "country": "IN",
+        "level": "senior",
+        "currency": "INR",
+        "min": 2500000,
+        "max": 8000000,
+        "as_of": "2026-06-21"
+      },
+      {
+        "country": "US",
+        "level": "senior",
+        "currency": "USD",
+        "min": 250000,
+        "max": 600000,
+        "as_of": "2026-06-21"
+      }
+    ],
+    "demand_trend": "stable",
+    "mental_health_notes": "Burnout rates among Indian doctors are reported around 30-45% in tertiary care settings. Long shifts, emotional load, and litigation risk are real. Therapy access and peer support remain weak inside many institutions.",
+    "failure_fallbacks": [
+      "nurse",
+      "pharmacist"
+    ]
+  },
+  "verified_mentor": {
+    "name": "Pending verification",
+    "bio": "Seat reserved for a verified MBBS practitioner. Reach out via GitHub to claim.",
+    "last_reviewed": "2026-06-21"
+  },
+  "sources": [
+    {
+      "title": "National Medical Commission of India",
+      "url": "https://www.nmc.org.in",
+      "fetched_on": "2026-06-21"
+    },
+    {
+      "title": "NEET UG official",
+      "url": "https://neet.nta.ac.in",
+      "fetched_on": "2026-06-21"
+    }
+  ]
+}

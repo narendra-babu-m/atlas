@@ -1,0 +1,64 @@
+{
+  "id": "ai-researcher",
+  "layer": "career",
+  "name": "AI / ML Researcher",
+  "description": "Researcher pushing the frontier of machine learning, typically at a university lab, a frontier lab (Anthropic, DeepMind, OpenAI), or industry research org.",
+  "country": [
+    "IN",
+    "US",
+    "UK",
+    "global"
+  ],
+  "tags": [
+    "frontier-tech",
+    "publication-driven",
+    "global-mobility"
+  ],
+  "career_details": {
+    "day_in_life": "Mix of reading recent papers, coding experiments, debugging training runs that take days, writing up results, and weekly lab meetings. Publication deadlines warp time; the week before a NeurIPS or ICML cycle is sleep-deprived. The rest of the year alternates between exploration and grind. Compute access is half the job for frontier work; institutional brand opens doors that personal merit alone does not.",
+    "salary_ranges": [
+      {
+        "country": "IN",
+        "level": "entry",
+        "currency": "INR",
+        "min": 1500000,
+        "max": 4000000,
+        "as_of": "2026-06-21"
+      },
+      {
+        "country": "US",
+        "level": "entry",
+        "currency": "USD",
+        "min": 180000,
+        "max": 350000,
+        "as_of": "2026-06-21"
+      },
+      {
+        "country": "US",
+        "level": "senior",
+        "currency": "USD",
+        "min": 500000,
+        "max": 2000000,
+        "as_of": "2026-06-21"
+      }
+    ],
+    "demand_trend": "growing",
+    "mental_health_notes": "Publication pressure, reviewer cruelty, and the gap between hype and actual research progress all corrode well-being. Anecdotal but widespread reports of imposter syndrome and depression among PhD students.",
+    "failure_fallbacks": [
+      "ml-engineer",
+      "data-scientist"
+    ]
+  },
+  "verified_mentor": {
+    "name": "Pending verification",
+    "bio": "Seat reserved for an active researcher with \u22653 first-author papers at top-tier venues.",
+    "last_reviewed": "2026-06-21"
+  },
+  "sources": [
+    {
+      "title": "arXiv cs.LG",
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "fetched_on": "2026-06-21"
+    }
+  ]
+}

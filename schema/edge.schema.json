@@ -1,0 +1,51 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Atlas Edge",
+  "description": "An edge connects two nodes and carries the cost of crossing the gap.",
+  "type": "object",
+  "required": ["from", "to", "kind", "weight"],
+  "properties": {
+    "from": { "type": "string" },
+    "to": { "type": "string" },
+    "kind": {
+      "type": "string",
+      "enum": ["builds_on", "requires", "unlocks", "alternative_to", "pivots_to"],
+      "description": "builds_on: capability builds on foundation. requires: career requires credential. unlocks: foundation unlocks career. alternative_to: same destination, different route. pivots_to: lateral move."
+    },
+    "weight": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "0 = weak/optional, 1 = mandatory/strong"
+    },
+    "time_cost_months": { "type": "number", "minimum": 0 },
+    "money_cost": {
+      "type": "object",
+      "properties": {
+        "currency": { "type": "string" },
+        "min": { "type": "number" },
+        "max": { "type": "number" },
+        "country": { "type": "string" },
+        "as_of": { "type": "string", "format": "date" }
+      }
+    },
+    "age_window": {
+      "type": "object",
+      "properties": {
+        "min": { "type": "integer" },
+        "max": { "type": "integer" },
+        "country": { "type": "string" }
+      }
+    },
+    "success_rate": {
+      "type": "object",
+      "properties": {
+        "rate": { "type": "number", "minimum": 0, "maximum": 1 },
+        "sample_size": { "type": "integer" },
+        "source": { "type": "string", "format": "uri" },
+        "as_of": { "type": "string", "format": "date" }
+      }
+    },
+    "notes": { "type": "string", "maxLength": 500 }
+  }
+}

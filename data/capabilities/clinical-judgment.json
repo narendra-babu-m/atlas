@@ -1,0 +1,9 @@
+{
+  "id": "clinical-judgment",
+  "layer": "capability",
+  "name": "Clinical judgment",
+  "description": "Pattern-matching symptoms to causes; deciding when to act and when to wait.",
+  "country": [
+    "global"
+  ]
+}

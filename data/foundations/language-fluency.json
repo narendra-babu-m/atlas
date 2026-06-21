@@ -1,0 +1,9 @@
+{
+  "id": "language-fluency",
+  "layer": "foundation",
+  "name": "Language fluency",
+  "description": "Strong English plus at least one widely-spoken language; comfort writing and speaking under pressure.",
+  "country": [
+    "global"
+  ]
+}

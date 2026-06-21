@@ -1,0 +1,9 @@
+{
+  "id": "leadership",
+  "layer": "capability",
+  "name": "Leadership under pressure",
+  "description": "Calling decisions when stakes are high and information is incomplete.",
+  "country": [
+    "global"
+  ]
+}

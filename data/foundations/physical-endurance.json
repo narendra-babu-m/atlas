@@ -1,0 +1,9 @@
+{
+  "id": "physical-endurance",
+  "layer": "foundation",
+  "name": "Physical endurance",
+  "description": "Cardiovascular fitness, strength, and the ability to function on poor sleep.",
+  "country": [
+    "global"
+  ]
+}

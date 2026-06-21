@@ -1,0 +1,266 @@
+[
+  {
+    "from": "biology-fluency",
+    "to": "neet-ug",
+    "kind": "requires",
+    "weight": 1.0,
+    "notes": "NEET UG syllabus is biology-heavy; cannot crack it without deep biology fluency."
+  },
+  {
+    "from": "discipline",
+    "to": "neet-ug",
+    "kind": "requires",
+    "weight": 0.9,
+    "time_cost_months": 24,
+    "money_cost": {
+      "currency": "INR",
+      "min": 200000,
+      "max": 500000,
+      "country": "IN",
+      "as_of": "2026-06-21"
+    },
+    "success_rate": {
+      "rate": 0.06,
+      "sample_size": 2400000,
+      "source": "https://neet.nta.ac.in",
+      "as_of": "2026-06-21"
+    },
+    "age_window": {
+      "min": 17,
+      "max": 25,
+      "country": "IN"
+    },
+    "notes": "~6% clear NEET UG into MBBS seats. Coaching prep typically 1-2 years."
+  },
+  {
+    "from": "neet-ug",
+    "to": "mbbs",
+    "kind": "requires",
+    "weight": 1.0,
+    "time_cost_months": 66,
+    "notes": "5.5 years including internship."
+  },
+  {
+    "from": "mbbs",
+    "to": "doctor",
+    "kind": "requires",
+    "weight": 1.0
+  },
+  {
+    "from": "empathy",
+    "to": "clinical-judgment",
+    "kind": "builds_on",
+    "weight": 0.7
+  },
+  {
+    "from": "clinical-judgment",
+    "to": "doctor",
+    "kind": "requires",
+    "weight": 0.9
+  },
+  {
+    "from": "spatial-reasoning",
+    "to": "dgca-cpl",
+    "kind": "requires",
+    "weight": 0.9
+  },
+  {
+    "from": "math-intuition",
+    "to": "dgca-cpl",
+    "kind": "requires",
+    "weight": 0.7
+  },
+  {
+    "from": "discipline",
+    "to": "dgca-cpl",
+    "kind": "requires",
+    "weight": 0.8,
+    "time_cost_months": 24,
+    "money_cost": {
+      "currency": "INR",
+      "min": 4500000,
+      "max": 7500000,
+      "country": "IN",
+      "as_of": "2026-06-21"
+    },
+    "notes": "Capital-intensive. Includes ground school, flight hours, exams, type rating."
+  },
+  {
+    "from": "physical-endurance",
+    "to": "dgca-cpl",
+    "kind": "requires",
+    "weight": 0.6,
+    "notes": "Class 1 medical required; ongoing fitness checks."
+  },
+  {
+    "from": "crisis-calm",
+    "to": "commercial-pilot",
+    "kind": "requires",
+    "weight": 1.0
+  },
+  {
+    "from": "spatial-reasoning",
+    "to": "crisis-calm",
+    "kind": "builds_on",
+    "weight": 0.4
+  },
+  {
+    "from": "dgca-cpl",
+    "to": "commercial-pilot",
+    "kind": "requires",
+    "weight": 1.0
+  },
+  {
+    "from": "discipline",
+    "to": "upsc-cse",
+    "kind": "requires",
+    "weight": 1.0,
+    "time_cost_months": 24,
+    "money_cost": {
+      "currency": "INR",
+      "min": 100000,
+      "max": 400000,
+      "country": "IN",
+      "as_of": "2026-06-21"
+    },
+    "success_rate": {
+      "rate": 0.001,
+      "sample_size": 1000000,
+      "source": "https://upsc.gov.in",
+      "as_of": "2026-06-21"
+    },
+    "age_window": {
+      "min": 21,
+      "max": 32,
+      "country": "IN"
+    },
+    "notes": "Roughly 1-in-1000 cracks the exam. 2-3 attempts typical."
+  },
+  {
+    "from": "language-fluency",
+    "to": "upsc-cse",
+    "kind": "requires",
+    "weight": 0.8
+  },
+  {
+    "from": "critical-thinking",
+    "to": "upsc-cse",
+    "kind": "requires",
+    "weight": 0.9
+  },
+  {
+    "from": "ethics",
+    "to": "governance-craft",
+    "kind": "builds_on",
+    "weight": 0.7
+  },
+  {
+    "from": "governance-craft",
+    "to": "ias-officer",
+    "kind": "requires",
+    "weight": 0.8
+  },
+  {
+    "from": "leadership",
+    "to": "ias-officer",
+    "kind": "requires",
+    "weight": 0.9
+  },
+  {
+    "from": "upsc-cse",
+    "to": "ias-officer",
+    "kind": "requires",
+    "weight": 1.0
+  },
+  {
+    "from": "math-intuition",
+    "to": "phd",
+    "kind": "requires",
+    "weight": 0.9
+  },
+  {
+    "from": "code-literacy",
+    "to": "phd",
+    "kind": "requires",
+    "weight": 0.8
+  },
+  {
+    "from": "research-rigor",
+    "to": "phd",
+    "kind": "requires",
+    "weight": 1.0,
+    "time_cost_months": 60,
+    "money_cost": {
+      "currency": "USD",
+      "min": 0,
+      "max": 80000,
+      "country": "US",
+      "as_of": "2026-06-21"
+    },
+    "notes": "Stipend covers cost at most top US/EU programs. Indian PhD stipends typically \u20b935-50k/month."
+  },
+  {
+    "from": "critical-thinking",
+    "to": "research-rigor",
+    "kind": "builds_on",
+    "weight": 0.8
+  },
+  {
+    "from": "mental-resilience",
+    "to": "phd",
+    "kind": "requires",
+    "weight": 0.7,
+    "notes": "Long timelines, frequent rejection, isolated work."
+  },
+  {
+    "from": "phd",
+    "to": "ai-researcher",
+    "kind": "requires",
+    "weight": 0.85,
+    "notes": "Frontier labs increasingly hire strong engineers without PhD, but academic/lab pathways still require it."
+  },
+  {
+    "from": "system-thinking",
+    "to": "ai-researcher",
+    "kind": "builds_on",
+    "weight": 0.7
+  },
+  {
+    "from": "discipline",
+    "to": "doctor",
+    "kind": "unlocks",
+    "weight": 0.6
+  },
+  {
+    "from": "discipline",
+    "to": "commercial-pilot",
+    "kind": "unlocks",
+    "weight": 0.6
+  },
+  {
+    "from": "discipline",
+    "to": "ias-officer",
+    "kind": "unlocks",
+    "weight": 0.7
+  },
+  {
+    "from": "discipline",
+    "to": "ai-researcher",
+    "kind": "unlocks",
+    "weight": 0.5
+  },
+  {
+    "from": "doctor",
+    "to": "ai-researcher",
+    "kind": "pivots_to",
+    "weight": 0.3,
+    "notes": "Clinical AI researcher path: MBBS + ML training; growing pipeline."
+  },
+  {
+    "from": "ias-officer",
+    "to": "ai-researcher",
+    "kind": "pivots_to",
+    "weight": 0.1,
+    "notes": "Rare but real: officers moving into policy research and AI governance."
+  }
+]

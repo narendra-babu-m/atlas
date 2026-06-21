@@ -1,0 +1,9 @@
+{
+  "id": "spatial-reasoning",
+  "layer": "foundation",
+  "name": "Spatial reasoning",
+  "description": "Mental rotation, 3D awareness, navigation under load.",
+  "country": [
+    "global"
+  ]
+}

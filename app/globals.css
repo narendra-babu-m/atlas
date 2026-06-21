@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { background: #0e0f12; color: #e8ecf3; }
+* { box-sizing: border-box; }
+
+.react-flow__node {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+.react-flow__edge-path {
+  stroke: #2a2e36;
+  stroke-width: 1.5;
+}
+.react-flow__edge.selected .react-flow__edge-path,
+.react-flow__edge:hover .react-flow__edge-path {
+  stroke: #5ab1ff;
+  stroke-width: 2;
+}
+.react-flow__controls,
+.react-flow__minimap {
+  background: #16181d !important;
+  border: 1px solid #2a2e36 !important;
+}
+.react-flow__controls-button {
+  background: #16181d !important;
+  border-bottom: 1px solid #2a2e36 !important;
+  color: #e8ecf3 !important;
+  fill: #e8ecf3 !important;
+}
+.react-flow__attribution {
+  background: transparent !important;
+  color: #7a8190 !important;
+}

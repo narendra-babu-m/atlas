@@ -1,0 +1,9 @@
+{
+  "id": "crisis-calm",
+  "layer": "capability",
+  "name": "Crisis calm",
+  "description": "Lowering your heart rate as the room's rises. Required by pilots, surgeons, officers.",
+  "country": [
+    "global"
+  ]
+}

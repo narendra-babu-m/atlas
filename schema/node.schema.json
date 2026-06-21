@@ -1,0 +1,76 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Atlas Node",
+  "description": "Schema for any node in the Atlas career graph. layer determines the role.",
+  "type": "object",
+  "required": ["id", "layer", "name", "description"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "kebab-case unique identifier"
+    },
+    "layer": {
+      "type": "string",
+      "enum": ["foundation", "capability", "credential", "career"]
+    },
+    "name": { "type": "string" },
+    "description": { "type": "string", "maxLength": 500 },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "country": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 2, "maxLength": 2 },
+      "description": "ISO alpha-2 codes. global = applies everywhere."
+    },
+    "verified_mentor": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "linkedin": { "type": "string", "format": "uri" },
+        "bio": { "type": "string", "maxLength": 280 },
+        "last_reviewed": { "type": "string", "format": "date" }
+      },
+      "required": ["name", "last_reviewed"]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title", "url", "fetched_on"],
+        "properties": {
+          "title": { "type": "string" },
+          "url": { "type": "string", "format": "uri" },
+          "fetched_on": { "type": "string", "format": "date" }
+        }
+      }
+    },
+    "career_details": {
+      "type": "object",
+      "description": "Only present when layer = career",
+      "properties": {
+        "day_in_life": { "type": "string", "maxLength": 1500 },
+        "salary_ranges": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["country", "level", "currency", "min", "max", "as_of"],
+            "properties": {
+              "country": { "type": "string" },
+              "level": { "type": "string", "enum": ["entry", "mid", "senior", "top"] },
+              "currency": { "type": "string" },
+              "min": { "type": "number" },
+              "max": { "type": "number" },
+              "as_of": { "type": "string", "format": "date" }
+            }
+          }
+        },
+        "demand_trend": { "type": "string", "enum": ["growing", "stable", "shrinking", "unknown"] },
+        "mental_health_notes": { "type": "string", "maxLength": 1000 },
+        "failure_fallbacks": {
+          "type": "array",
+          "items": { "type": "string", "description": "id of another career node" }
+        }
+      }
+    }
+  }
+}

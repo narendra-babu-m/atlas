@@ -1,0 +1,9 @@
+{
+  "id": "financial-literacy",
+  "layer": "foundation",
+  "name": "Financial literacy",
+  "description": "Understanding assets vs liabilities, compounding, taxes, basic investing.",
+  "country": [
+    "global"
+  ]
+}

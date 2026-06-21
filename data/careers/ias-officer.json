@@ -1,0 +1,58 @@
+{
+  "id": "ias-officer",
+  "layer": "career",
+  "name": "IAS Officer (Indian Administrative Service)",
+  "description": "Officer of the elite generalist administrative service of the Government of India, recruited through UPSC CSE, allocated to a state cadre, posted across district administration, central deputations, and policy roles.",
+  "country": [
+    "IN"
+  ],
+  "tags": [
+    "government",
+    "power",
+    "low-pay-high-status"
+  ],
+  "career_details": {
+    "day_in_life": "As a young SDM or DM, your day mixes land disputes, public grievance hearings, law-and-order coordination, scheme implementation reviews, and political interface. Files arrive faster than time to read them. The phone never stops. Travel within the district eats most field hours. As you climb, the work shifts from district operations to state-level policy, then sometimes central secretariat. The pay caps low; the institutional power is real.",
+    "salary_ranges": [
+      {
+        "country": "IN",
+        "level": "entry",
+        "currency": "INR",
+        "min": 700000,
+        "max": 950000,
+        "as_of": "2026-06-21"
+      },
+      {
+        "country": "IN",
+        "level": "senior",
+        "currency": "INR",
+        "min": 2000000,
+        "max": 2800000,
+        "as_of": "2026-06-21"
+      }
+    ],
+    "demand_trend": "stable",
+    "mental_health_notes": "UPSC preparation has a documented suicide and severe-depression footprint among aspirants who fail repeated attempts. Successful officers report political pressure, transfer anxiety, and isolation in early postings. Mental health support inside the service has improved post-2020 but remains under-discussed.",
+    "failure_fallbacks": [
+      "ips-officer",
+      "state-pcs-officer"
+    ]
+  },
+  "verified_mentor": {
+    "name": "Pending verification",
+    "bio": "Seat reserved for a serving or retired IAS officer. Reach out via GitHub to claim.",
+    "last_reviewed": "2026-06-21"
+  },
+  "sources": [
+    {
+      "title": "UPSC",
+      "url": "https://www.upsc.gov.in",
+      "fetched_on": "2026-06-21"
+    },
+    {
+      "title": "DoPT cadre allocation",
+      "url": "https://dopt.gov.in",
+      "fetched_on": "2026-06-21"
+    }
+  ]
+}

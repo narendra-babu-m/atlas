@@ -1,0 +1,9 @@
+{
+  "id": "research-rigor",
+  "layer": "capability",
+  "name": "Research rigor",
+  "description": "Designing experiments, controlling for variables, publishing reproducibly.",
+  "country": [
+    "global"
+  ]
+}

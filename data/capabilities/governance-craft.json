@@ -1,0 +1,9 @@
+{
+  "id": "governance-craft",
+  "layer": "capability",
+  "name": "Governance craft",
+  "description": "Writing, defending, and implementing policy that holds when tested.",
+  "country": [
+    "global"
+  ]
+}
